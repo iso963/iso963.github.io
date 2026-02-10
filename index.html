@@ -1,107 +1,125 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
-  <title>Random Arena</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="صفحة ترشيحات Productivity Hub & Desk Setups لأفضل أدوات المكتب الذكي وديكور المكاتب وروابط أمازون الملهمة من Pinterest." />
+  <meta name="keywords" content="Productivity, Desk Setup, Office Decor, Amazon Finds, Pinterest Inspiration" />
+  <title>Productivity Hub & Desk Setups</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="app">
-    <header class="app-header">
-      <div class="brand">
-        <span class="logo-dot"></span>
-        <span class="brand-text">Random Arena</span>
+  <div class="view-mode" aria-label="وضع العرض">
+    <span class="view-mode-label">وضع العرض:</span>
+    <button class="view-btn active" type="button" data-view="desktop">كمبيوتر</button>
+    <button class="view-btn" type="button" data-view="mobile">هاتف</button>
+  </div>
+
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="top-nav container">
+        <span class="brand">Productivity Hub & Desk Setups</span>
+        <a class="nav-cta pinterest-cta" href="https://www.pinterest.com/simon1979q/" target="_blank" rel="noopener noreferrer">استلهم المزيد من التصاميم عبر Pinterest</a>
+      </nav>
+
+      <div class="hero-content container">
+        <p class="badge">Amazon Finds for Smart Workspaces</p>
+        <h1>ارتقِ بإنتاجيتك مع أفضل أدوات ومستلزمات المكتب الذكي</h1>
+        <p class="hero-text">نختار لك بعناية أفضل المنتجات التقنية والديكورات التي تجعل مساحة عملك أكثر إلهاماً وكفاءة</p>
       </div>
-      <p class="subtitle">Physics-inspired random name picker (no wheel).</p>
     </header>
 
-    <main class="app-main">
-      <!-- Left side: Controls -->
-      <section class="control-panel">
-        <div class="panel glass">
-          <h2>Names</h2>
-          <div class="name-input-row">
-            <input
-              id="nameInput"
-              type="text"
-              placeholder="Type a name and press Add"
-            />
-            <button id="addNameBtn" class="btn primary">Add</button>
-          </div>
-
-          <div class="hint">
-            Tip: Press Enter to add. Double-click a name to edit.
-          </div>
-
-          <ul id="nameList" class="name-list">
-            <!-- Dynamic list of names -->
-          </ul>
-
-          <div class="list-actions">
-            <button id="clearListBtn" class="btn ghost">Clear all</button>
-            <button id="shuffleListBtn" class="btn ghost">Shuffle</button>
-          </div>
+    <main>
+      <section class="section container">
+        <div class="section-head">
+          <h2>أدوات تقنية</h2>
+          <p>حلول عملية لسرعة الأداء وراحة الاستخدام أثناء العمل اليومي.</p>
         </div>
 
-        <div class="panel glass">
-          <h2>Mode</h2>
-          <div class="mode-buttons">
-            <button
-              class="btn mode-btn active"
-              data-mode="floating"
-              id="modeFloating"
-            >
-              Floating Cards
-            </button>
-            <button
-              class="btn mode-btn"
-              data-mode="hex"
-              id="modeHex"
-            >
-              Hexagon Arena
-            </button>
-            <button
-              class="btn mode-btn"
-              data-mode="roulette"
-              id="modeRoulette"
-            >
-              Vertical Roulette
-            </button>
+        <div class="product-grid">
+          <article class="product-card">
+            <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=1200&q=80" alt="ماوس لاسلكي احترافي" loading="lazy" />
+            <div class="product-content">
+              <h3>ماوس لاسلكي احترافي</h3>
+              <p class="rating" aria-label="تقييم 5 من 5">★★★★★</p>
+              <a class="buy-btn" href="https://www.amazon.com" target="_blank" rel="noopener noreferrer">عرض السعر على أمازون</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=1200&q=80" alt="لوحة مفاتيح ميكانيكية هادئة" loading="lazy" />
+            <div class="product-content">
+              <h3>لوحة مفاتيح ميكانيكية هادئة</h3>
+              <p class="rating" aria-label="تقييم 4.5 من 5">★★★★☆</p>
+              <a class="buy-btn" href="https://www.amazon.com" target="_blank" rel="noopener noreferrer">عرض السعر على أمازون</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-soft">
+        <div class="container">
+          <div class="section-head">
+            <h2>إضاءة وديكور</h2>
+            <p>إضافات أنيقة تمنح المكتب أجواء مريحة وتحفّز التركيز.</p>
           </div>
 
-          <div class="controls-row">
-            <button id="randomizeBtn" class="btn accent">
-              Start Random Arena
-            </button>
-          </div>
+          <div class="product-grid">
+            <article class="product-card">
+              <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80" alt="إضاءة RGB خلف الشاشة" loading="lazy" />
+              <div class="product-content">
+                <h3>إضاءة RGB خلف الشاشة</h3>
+                <p class="rating" aria-label="تقييم 5 من 5">★★★★★</p>
+                <a class="buy-btn" href="https://www.amazon.com" target="_blank" rel="noopener noreferrer">عرض السعر على أمازون</a>
+              </div>
+            </article>
 
-          <div class="note">
-            For best suspense, add at least 3 names.
+            <article class="product-card">
+              <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=1200&q=80" alt="مصباح مكتب ذكي مع شاحن لاسلكي" loading="lazy" />
+              <div class="product-content">
+                <h3>مصباح مكتب ذكي مع شاحن لاسلكي</h3>
+                <p class="rating" aria-label="تقييم 4.5 من 5">★★★★☆</p>
+                <a class="buy-btn" href="https://www.amazon.com" target="_blank" rel="noopener noreferrer">عرض السعر على أمازون</a>
+              </div>
+            </article>
           </div>
         </div>
       </section>
 
-      <!-- Right side: Arena -->
-      <section class="arena-panel">
-        <div class="panel glass arena-wrapper">
-          <h2 id="arenaTitle">Floating Cards Arena</h2>
+      <section class="section container">
+        <div class="section-head">
+          <h2>منظمات ذكية</h2>
+          <p>نظام عمل مرتب يساعدك على الاستمرارية ووضوح المهام.</p>
+        </div>
 
-          <!-- Arena container where we draw names according to mode -->
-          <div id="arena" class="arena floating-mode">
-            <!-- Populated dynamically by JavaScript -->
-          </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=80" alt="حامل لابتوب ألومنيوم" loading="lazy" />
+            <div class="product-content">
+              <h3>حامل لابتوب ألومنيوم</h3>
+              <p class="rating" aria-label="تقييم 5 من 5">★★★★★</p>
+              <a class="buy-btn" href="https://www.amazon.com" target="_blank" rel="noopener noreferrer">عرض السعر على أمازون</a>
+            </div>
+          </article>
 
-          <div id="winnerBanner" class="winner-banner hidden">
-            <span class="winner-label">Selected:</span>
-            <span id="winnerName" class="winner-name"></span>
-          </div>
+          <article class="product-card">
+            <img src="https://images.unsplash.com/photo-1487611459768-bd414656ea10?auto=format&fit=crop&w=1200&q=80" alt="منظم كابلات مغناطيسي" loading="lazy" />
+            <div class="product-content">
+              <h3>منظم كابلات مغناطيسي</h3>
+              <p class="rating" aria-label="تقييم 4.5 من 5">★★★★☆</p>
+              <a class="buy-btn" href="https://www.amazon.com" target="_blank" rel="noopener noreferrer">عرض السعر على أمازون</a>
+            </div>
+          </article>
         </div>
       </section>
     </main>
 
-    <footer class="app-footer">
-      <span>Built with vanilla JS • Dark mode • Neon / glassmorphism</span>
+    <footer class="footer">
+      <a class="footer-pinterest" href="https://www.pinterest.com/simon1979q/" target="_blank" rel="noopener noreferrer">استلهم المزيد من التصاميم عبر Pinterest</a>
+      <p>© <span id="year"></span> Productivity Hub & Desk Setups - جميع الحقوق محفوظة</p>
     </footer>
   </div>
 
